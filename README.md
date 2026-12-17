@@ -11,7 +11,7 @@ DESCRIPTION:
 A lightweight utility designed to easily customize and replace the default
 crosshair in Half-Life 1, Opposing Force, Blue Shift, and any GoldSrc mod
 (e.g., Counter-Strike 1.6 "cstrike", Team Fortress Classic "tfc", etc.) on
-both Windows and Linux.
+both Windows and Linux. The utility supports, among others, the latest versions of the game (25th Anniversary edition)!
 
 SUPPORTED GAMES & COLOR THEMES:
 - [Half-Life] (Orange Theme) -> targets "valve/sprites"
