@@ -3,6 +3,9 @@ This is a simple piece of software for changing the crosshair in the game Half-L
 
 "The program is automatically compiled from the source code the first time the .bat file is run. You can personally inspect the .cs file using Notepad to verify the software's safety."
 
+<img width="757" height="697" alt="img1" src="https://github.com/user-attachments/assets/c750a415-d4c2-4f17-8616-fc0c06a4d532" />
+
+
 Crosshair Change
 Greetings, everyone! I know very well that many of you dislike the default crosshairs in Half-Life. While the game itself is great—whether you’re playing solo or in multiplayer with friends—do those default crosshairs (and their colors) just drive you crazy? Well, there’s a solution!
 I’ve created a simple piece of software that lets you change the crosshair in-game. It only modifies the crosshair and leaves your other configuration files untouched, so you don’t have to worry.
