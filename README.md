@@ -38,5 +38,7 @@ INSTALLATION & USAGE (LINUX / STEAM DECK):
 2. Select your game mode, crosshair shape, and color, then click
 "INSTALL CROSSHAIR".
 
+P.S- You don't need to enable "Allow custom addon content" in the game settings! Just restart the game after changing your crosshair!
+
 
 #HL #Half-Life #Half-life_Crosshair_Changer #HLCC
